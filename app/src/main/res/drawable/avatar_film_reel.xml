@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Carrete externo -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,4 C13,4 4,13 4,24 C4,35 13,44 24,44 C35,44 44,35 44,24 C44,13 35,4 24,4 Z M24,10 C31.7,10 38,16.3 38,24 C38,31.7 31.7,38 24,38 C16.3,38 10,31.7 10,24 C10,16.3 16.3,10 24,10 Z" />
+    <!-- Perforaciones -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,14 m-2,0 a2,2 0 1,1 4,0 a2,2 0 1,1 -4,0 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,34 m-2,0 a2,2 0 1,1 4,0 a2,2 0 1,1 -4,0 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14,24 m-2,0 a2,2 0 1,1 4,0 a2,2 0 1,1 -4,0 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,24 m-2,0 a2,2 0 1,1 4,0 a2,2 0 1,1 -4,0 Z" />
+    <!-- Centro -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,22 m-2,0 a2,2 0 1,1 4,0 a2,2 0 1,1 -4,0 Z" />
+</vector>

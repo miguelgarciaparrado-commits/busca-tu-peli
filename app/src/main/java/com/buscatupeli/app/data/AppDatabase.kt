@@ -13,7 +13,7 @@ import androidx.room.TypeConverters
         OwnedPlatform::class,
         MediaCacheEntry::class
     ],
-    version = 1,
+    version = 2,
     exportSchema = false
 )
 @TypeConverters(Converters::class)

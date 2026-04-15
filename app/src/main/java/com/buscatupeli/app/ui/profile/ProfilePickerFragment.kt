@@ -33,19 +33,21 @@ class ProfilePickerFragment : GuidedStepSupportFragment() {
                 .build()
         )
         lifecycleScope.launch {
+            val ctx = requireContext()
             val all = App.container().profileRepository.all()
             val newActions = mutableListOf<GuidedAction>()
             all.forEach { p ->
                 newActions.add(
-                    GuidedAction.Builder(requireContext())
+                    GuidedAction.Builder(ctx)
                         .id(p.id)
+                        .icon(AvatarDrawables.forProfile(ctx, p))
                         .title(p.name)
                         .description(getString(R.string.profile_entry_description))
                         .build()
                 )
             }
             newActions.add(
-                GuidedAction.Builder(requireContext())
+                GuidedAction.Builder(ctx)
                     .id(ACTION_CREATE)
                     .title(getString(R.string.profile_picker_create))
                     .description(getString(R.string.profile_picker_create_hint))

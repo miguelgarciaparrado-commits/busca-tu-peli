@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Entrada de cine -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M4,14 L44,14 L44,20 C41,20 39,22 39,24 C39,26 41,28 44,28 L44,34 L4,34 L4,28 C7,28 9,26 9,24 C9,22 7,20 4,20 Z" />
+    <!-- Línea perforada -->
+    <path
+        android:fillColor="#1B1F3B"
+        android:pathData="M22,18 L26,18 L26,20 L22,20 Z M22,22 L26,22 L26,24 L22,24 Z M22,26 L26,26 L26,28 L22,28 Z M22,30 L26,30 L26,32 L22,32 Z" />
+</vector>

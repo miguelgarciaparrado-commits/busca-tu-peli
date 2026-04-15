@@ -14,8 +14,14 @@ class ProfileRepository(
 
     suspend fun byId(id: Long): Profile? = profileDao.byId(id)
 
-    suspend fun create(name: String, avatarColor: Int): Long =
-        profileDao.upsert(Profile(name = name, avatarColor = avatarColor))
+    suspend fun create(name: String, avatarColor: Int, avatarIcon: String): Long =
+        profileDao.upsert(
+            Profile(
+                name = name,
+                avatarColor = avatarColor,
+                avatarIcon = avatarIcon
+            )
+        )
 
     suspend fun delete(id: Long) {
         profileDao.delete(id)

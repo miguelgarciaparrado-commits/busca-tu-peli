@@ -13,8 +13,10 @@ import androidx.room.PrimaryKey
 data class Profile(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,
     val name: String,
-    /** Entero con color ARGB para el avatar (no usamos imágenes). */
+    /** Color ARGB del fondo del avatar. */
     val avatarColor: Int,
+    /** Nombre del enum ProfileAvatar con el icono temático. */
+    val avatarIcon: String = "CLAPPERBOARD",
     val createdAt: Long = System.currentTimeMillis()
 )
 

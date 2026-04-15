@@ -8,6 +8,7 @@ import androidx.leanback.widget.GuidedAction
 import androidx.lifecycle.lifecycleScope
 import com.buscatupeli.app.App
 import com.buscatupeli.app.R
+import com.buscatupeli.app.data.ProfileAvatar
 import kotlinx.coroutines.launch
 
 class CreateProfileFragment : GuidedStepSupportFragment() {
@@ -57,7 +58,8 @@ class CreateProfileFragment : GuidedStepSupportFragment() {
         lifecycleScope.launch {
             val repo = App.container().profileRepository
             val color = randomColor()
-            val id = repo.create(name, color)
+            val avatar = ProfileAvatar.random()
+            val id = repo.create(name, color, avatar.name)
             repo.activate(id)
             GuidedStepSupportFragment.add(
                 parentFragmentManager,
