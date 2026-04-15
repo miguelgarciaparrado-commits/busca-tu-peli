@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BuscaTuPeli" parent="Theme.Leanback" />
+    <style name="Theme.BuscaTuPeli.Browse" parent="Theme.Leanback.Browse" />
+    <style name="Theme.BuscaTuPeli.Details" parent="Theme.Leanback.Details" />
+</resources>

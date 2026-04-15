@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Busca Tu Peli</string>
+    <string name="home_hint">Pulsa la lupa para buscar</string>
+    <string name="search_results">Resultados para «%1$s»</string>
+    <string name="loading_providers">Buscando plataformas…</string>
+    <string name="error_loading">No se pudieron cargar las plataformas</string>
+    <string name="not_available_any">No disponible en las plataformas configuradas</string>
+    <string name="available_on">Disponible en: %1$s</string>
+    <string name="open_in">Abrir en %1$s</string>
+    <string name="see_providers">Ver proveedores</string>
+    <string name="search_hint">Busca películas, series o documentales</string>
+    <string name="search_label">Busca Tu Peli</string>
+</resources>

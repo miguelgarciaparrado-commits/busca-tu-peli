@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- Android TV requisitos -->
+    <uses-feature
+        android:name="android.software.leanback"
+        android:required="true" />
+    <uses-feature
+        android:name="android.hardware.touchscreen"
+        android:required="false" />
+
+    <!-- Para consultar si las apps de las plataformas están instaladas -->
+    <queries>
+        <package android:name="com.netflix.ninja" />            <!-- Netflix ATV -->
+        <package android:name="com.netflix.mediaclient" />      <!-- Netflix móvil -->
+        <package android:name="com.amazon.amazonvideo.livingroom" /> <!-- Prime Video TV -->
+        <package android:name="com.amazon.avod.thirdpartyclient" />
+        <package android:name="com.disney.disneyplus" />        <!-- Disney+ -->
+        <package android:name="com.wbd.stream" />               <!-- Max -->
+        <package android:name="com.hbo.hbonow" />
+        <package android:name="com.apple.atve.androidtv.appletv" /> <!-- Apple TV -->
+        <package android:name="com.apple.atve.amazon.appletv" />
+        <package android:name="es.plus.yomvi" />                <!-- Movistar Plus+ -->
+        <package android:name="es.plus.movistarplus.tv" />
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:banner="@drawable/app_banner"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:logo="@drawable/app_banner"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BuscaTuPeli"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".MainActivity"
+            android:banner="@drawable/app_banner"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher"
+            android:label="@string/app_name"
+            android:logo="@drawable/app_banner"
+            android:screenOrientation="landscape">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+            </intent-filter>
+
+            <meta-data
+                android:name="android.app.searchable"
+                android:resource="@xml/searchable" />
+        </activity>
+
+        <activity
+            android:name=".SearchActivity"
+            android:exported="false"
+            android:screenOrientation="landscape" />
+
+        <activity
+            android:name=".DetailsActivity"
+            android:exported="false"
+            android:screenOrientation="landscape" />
+
+    </application>
+</manifest>
