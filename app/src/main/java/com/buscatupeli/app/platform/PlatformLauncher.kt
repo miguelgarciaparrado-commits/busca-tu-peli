@@ -142,12 +142,15 @@ object PlatformLauncher {
 enum class PlatformKey(
     val displayName: String,
     val preferredPackages: List<String>,
-    val customScheme: String?
+    val customScheme: String?,
+    /** Ids de proveedor en TMDB/JustWatch — se usan en /discover?with_watch_providers. */
+    val tmdbProviderIds: List<Int>
 ) {
     NETFLIX(
         displayName = "Netflix",
         preferredPackages = listOf("com.netflix.ninja", "com.netflix.mediaclient"),
-        customScheme = "nflx://www.netflix.com/browse"
+        customScheme = "nflx://www.netflix.com/browse",
+        tmdbProviderIds = listOf(8, 175, 307)
     ),
     PRIME_VIDEO(
         displayName = "Prime Video",
@@ -155,17 +158,20 @@ enum class PlatformKey(
             "com.amazon.amazonvideo.livingroom",
             "com.amazon.avod.thirdpartyclient"
         ),
-        customScheme = null
+        customScheme = null,
+        tmdbProviderIds = listOf(9, 10, 119, 1853)
     ),
     DISNEY_PLUS(
         displayName = "Disney+",
         preferredPackages = listOf("com.disney.disneyplus"),
-        customScheme = null
+        customScheme = null,
+        tmdbProviderIds = listOf(337, 2739)
     ),
     MAX(
         displayName = "Max",
         preferredPackages = listOf("com.wbd.stream", "com.hbo.hbonow"),
-        customScheme = null
+        customScheme = null,
+        tmdbProviderIds = listOf(384, 1899, 3186, 15)
     ),
     APPLE_TV(
         displayName = "Apple TV",
@@ -173,12 +179,14 @@ enum class PlatformKey(
             "com.apple.atve.androidtv.appletv",
             "com.apple.atve.amazon.appletv"
         ),
-        customScheme = null
+        customScheme = null,
+        tmdbProviderIds = listOf(2, 350)
     ),
     MOVISTAR_PLUS(
         displayName = "Movistar Plus+",
         preferredPackages = listOf("es.plus.yomvi", "es.plus.movistarplus.tv"),
-        customScheme = null
+        customScheme = null,
+        tmdbProviderIds = listOf(149, 1880, 1881)
     );
 
     fun webSearchUrl(title: String): String {

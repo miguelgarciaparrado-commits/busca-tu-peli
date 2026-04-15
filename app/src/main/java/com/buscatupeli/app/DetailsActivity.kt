@@ -18,6 +18,10 @@ class DetailsActivity : FragmentActivity() {
                     putString(EXTRA_OVERVIEW, intent.getStringExtra(EXTRA_OVERVIEW))
                     putString(EXTRA_POSTER, intent.getStringExtra(EXTRA_POSTER))
                     putString(EXTRA_BACKDROP, intent.getStringExtra(EXTRA_BACKDROP))
+                    intent.getIntArrayExtra(EXTRA_GENRE_IDS)?.let {
+                        putIntArray(EXTRA_GENRE_IDS, it)
+                    }
+                    putString(EXTRA_ORIG_LANG, intent.getStringExtra(EXTRA_ORIG_LANG))
                 }
             }
             supportFragmentManager.beginTransaction()
@@ -33,5 +37,7 @@ class DetailsActivity : FragmentActivity() {
         const val EXTRA_OVERVIEW = "extra_overview"
         const val EXTRA_POSTER = "extra_poster"
         const val EXTRA_BACKDROP = "extra_backdrop"
+        const val EXTRA_GENRE_IDS = "extra_genre_ids"
+        const val EXTRA_ORIG_LANG = "extra_orig_lang"
     }
 }

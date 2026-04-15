@@ -33,6 +33,7 @@
     </queries>
 
     <application
+        android:name=".App"
         android:allowBackup="true"
         android:banner="@drawable/app_banner"
         android:icon="@mipmap/ic_launcher"
@@ -69,6 +70,18 @@
             android:name=".DetailsActivity"
             android:exported="false"
             android:screenOrientation="landscape" />
+
+        <activity
+            android:name=".ui.profile.ProfilePickerActivity"
+            android:exported="false"
+            android:screenOrientation="landscape"
+            android:theme="@style/Theme.BuscaTuPeli" />
+
+        <activity
+            android:name=".ui.settings.SettingsActivity"
+            android:exported="false"
+            android:screenOrientation="landscape"
+            android:theme="@style/Theme.BuscaTuPeli" />
 
     </application>
 </manifest>

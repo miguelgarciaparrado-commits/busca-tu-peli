@@ -1,14 +1,50 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Busca Tu Peli</string>
+
+    <!-- Home -->
+    <string name="home_title_for">Hola, %1$s</string>
     <string name="home_hint">Pulsa la lupa para buscar</string>
+    <string name="empty_home_header">Busca un título y empezaremos a aprender de tus gustos</string>
+    <string name="row_settings">Ajustes</string>
+
+    <!-- Búsqueda -->
     <string name="search_results">Resultados para «%1$s»</string>
+    <string name="search_hint">Busca películas, series o documentales</string>
+    <string name="search_label">Busca Tu Peli</string>
+
+    <!-- Ficha -->
     <string name="loading_providers">Buscando plataformas…</string>
     <string name="error_loading">No se pudieron cargar las plataformas</string>
     <string name="not_available_any">No disponible en las plataformas configuradas</string>
     <string name="available_on">Disponible en: %1$s</string>
     <string name="open_in">Abrir en %1$s</string>
     <string name="see_providers">Ver proveedores</string>
-    <string name="search_hint">Busca películas, series o documentales</string>
-    <string name="search_label">Busca Tu Peli</string>
+    <string name="action_like">Me gusta</string>
+    <string name="action_dislike">No me gusta</string>
+    <string name="liked_toast">¡Tomamos nota de que te gusta!</string>
+    <string name="disliked_toast">Evitaremos recomendarte algo similar</string>
+
+    <!-- Perfil -->
+    <string name="profile_picker_title">¿Quién va a ver?</string>
+    <string name="profile_picker_subtitle">Cada persona tiene sus propios gustos y su propio historial</string>
+    <string name="profile_picker_create">Crear nuevo perfil</string>
+    <string name="profile_picker_create_hint">Añade a otra persona que use esta tele</string>
+    <string name="profile_entry_description">Seleccionar este perfil</string>
+
+    <string name="create_profile_title">Nuevo perfil</string>
+    <string name="create_profile_subtitle">Dale un nombre para guardarte tus gustos</string>
+    <string name="create_profile_name_label">Nombre</string>
+    <string name="create_profile_name_hint">Ej. Miguel</string>
+    <string name="continue_label">Continuar</string>
+    <string name="save_label">Guardar</string>
+    <string name="cancel_label">Cancelar</string>
+
+    <string name="onboard_platforms_title">¿Qué plataformas tienes?</string>
+    <string name="onboard_platforms_subtitle">Te recomendaremos solo contenido disponible en las que tú pagues</string>
+
+    <!-- Ajustes -->
+    <string name="clear_history_title">Borrar historial</string>
+    <string name="clear_history_subtitle">Eliminamos tus búsquedas, tus "me gusta" y los títulos abiertos. Las plataformas contratadas se mantienen.</string>
+    <string name="clear_history_confirm">Sí, borra todo</string>
 </resources>
